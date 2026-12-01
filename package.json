@@ -1,6 +1,7 @@
 {
   "devDependencies": {
     "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
     "typescript": "^7.0.2"
   },
   "name": "neural-network",
@@ -8,6 +9,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "demo": "tsx src/index.ts",
+    "train:mini-gpt": "tsx cli/mini-gpt/train.ts",
+    "generate:mini-gpt": "tsx cli/mini-gpt/generate.ts",
+    "typecheck": "tsc --noEmit -p .",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],

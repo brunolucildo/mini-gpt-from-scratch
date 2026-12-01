@@ -1,0 +1,32 @@
+TextDataset
+  vocab:     29
+  train ids: 1247
+  val ids:   1247
+  test ids:  1247
+  context:   96
+  train wins:1151
+TinyGPT
+  vocab:    29
+  dim:      64
+  context:  96
+  blocks:   1 (single-head attention + FFN)
+  params:   43101
+Training next-token on documents (no question/answer pairs)…
+Train examples: 460 (from 23 document sentences)
+Epoch 1/60 loss=1.1441
+Epoch 2/60 loss=0.2126
+Epoch 3/60 loss=0.1714
+Epoch 4/60 loss=0.0990
+Epoch 5/60 loss=0.0393
+Epoch 6/60 loss=0.0388
+Epoch 7/60 loss=0.0368
+Epoch 8/60 loss=0.2033
+Epoch 9/60 loss=0.3889
+Epoch 10/60 loss=0.1640
+Epoch 11/60 loss=0.0792
+Epoch 12/60 loss=0.0351
+Early stop at epoch 12 (loss < 0.06)
+Validation loss: 0.0341
+Test loss:       0.0341
+Saved model → ./models\mini-gpt.json
+Indexed 23 knowledge chunks → ./models\doc-store.json
